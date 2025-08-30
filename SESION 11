@@ -1,0 +1,6 @@
+//Crear una funcion
+function saludo (VALLOLETH) {
+    console.log("Hola como estas " );
+}
+nom = prompt("Ingrese su nombre");
+console.log("Hola como estas " (VALLOLETH);
